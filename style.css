@@ -1,0 +1,260 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at top left, #ff7ee5, #5b2cff 40%, #050615 80%);
+  color: #fff;
+}
+
+.wrapper {
+  width: 80vw;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.profile-card {
+  width: 100%;
+  background: #050815;
+  border-radius: 24px;
+  padding: 32px;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 32px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
+}
+
+/* colonne gauche */
+
+.profile-left {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.avatar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.avatar img {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #7c4dff;
+}
+
+.avatar-info h1 {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.avatar-info span {
+  font-size: 0.9rem;
+  color: #9aa0c6;
+}
+
+.btn-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+.btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.2s ease;
+  width: 100%;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #7c4dff, #4b80ff);
+  color: #fff;
+}
+
+.btn-secondary {
+  background: transparent;
+  border: 1px solid #3a3f66;
+  color: #fff;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+/* sections (parcours / expériences) */
+
+.section {
+  margin-top: 10px;
+}
+
+.section-title {
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #8a8fb5;
+  margin-bottom: 6px;
+}
+
+.section-box {
+  padding: 14px 16px;
+  border-radius: 16px;
+  background: #070b1c;
+  color: #a6acd4;
+  line-height: 1.5;
+}
+
+/* colonne droite */
+
+.profile-right {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.stat-box {
+  background: #070b1c;
+  border-radius: 18px;
+  padding: 16px;
+  text-align: center;
+}
+
+.stat-main {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.stat-label {
+  font-size: 0.8rem;
+  color: #8a8fb5;
+  margin-bottom: 4px;
+}
+
+.stat-sub {
+  font-size: 0.75rem;
+  color: #a6acd4;
+}
+
+/* preview + réseaux */
+
+.preview-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1.1fr);
+  gap: 20px;
+  align-items: stretch;
+}
+
+/* carte lien Praxys (option 3) */
+
+.og-preview {
+  background: #070b1c;
+  padding: 20px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+
+.og-preview a {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+  color: #fff;
+  width: 100%;
+}
+
+.favicon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+}
+
+.og-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.og-url {
+  font-size: 0.9rem;
+  color: #a6acd4;
+}
+
+/* réseaux sociaux */
+
+.social-box {
+  background: #070b1c;
+  border-radius: 18px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.social-title {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #c3c8f5;
+}
+
+.social-icons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.social-pill {
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid #3a3f66;
+  font-size: 0.83rem;
+  color: #a6acd4;
+  text-decoration: none;
+}
+
+.social-pill:hover {
+  background: rgba(124, 77, 255, 0.15);
+}
+
+.footer-text {
+  color: #6c719b;
+  font-size: 0.8rem;
+}
+
+/* responsive */
+
+@media (max-width: 900px) {
+  .profile-card {
+    grid-template-columns: 1fr;
+  }
+
+  .preview-panel {
+    grid-template-columns: 1fr;
+  }
+}
